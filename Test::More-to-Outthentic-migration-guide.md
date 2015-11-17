@@ -15,8 +15,8 @@ Migration guide for users came from classical Test::More framework.
 ## test more
 
 * `ok(10>1,'10 is bigger than 1')`
-* pass('good')
-* fail('bad')
+* `pass('good')`
+* `fail('bad')`
 
 
 ## outthentic
