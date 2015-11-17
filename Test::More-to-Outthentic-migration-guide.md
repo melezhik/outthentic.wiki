@@ -18,7 +18,7 @@ Migration guide for users came from classical Test::More framework.
 
 ## outthentic
 
-`validator: [ 10>1,'10 is bigger than 1']`
+* story.check: `validator: [ 10>1,'10 is bigger than 1']`
 
 # isa_ok()
 
@@ -27,10 +27,6 @@ Migration guide for users came from classical Test::More framework.
 `isa_ok([1,2,3],'ARRAY')`
 
 ## outthentic
-
-###   story.pl.                              
-`print ref [1,2,3]`
-
-### story.check
-`ARRAY`
+* story.pl : `print ref [1,2,3]`
+* story.check : `ARRAY`
 
