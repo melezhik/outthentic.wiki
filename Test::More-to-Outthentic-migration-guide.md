@@ -1,20 +1,36 @@
 Migration guide for users came from classical Test::More framework.
 
-# run prove
+# run tests
 
-      
-   prove t/ ===> strun
+## test more 
+
+`prove t/ ===> strun`
+
+## outthentic
+
+`strun`
 
 # ok()
 
-   ok(10>1,'10 is bigger than 1') ===> validator: [ 10>1,'10 is bigger than 1']
+## test more
+
+`ok(10>1,'10 is bigger than 1')`
+
+## outthentic
+
+`validator: [ 10>1,'10 is bigger than 1']`
 
 # isa_ok()
 
-   isa_ok([1,2,3],'ARRAY') ===> 
+## test more 
 
-   story.pl.                              story.check
+`isa_ok([1,2,3],'ARRAY')`
 
-   print ref [1,2,3]                      ARRAY
+## outthentic
 
+###   story.pl.                              
+`print ref [1,2,3]`
+
+### story.check
+`ARRAY`
 
