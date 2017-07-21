@@ -33,7 +33,7 @@ In short, story is elementary unit in Outthentic system. _Usually_ story is an a
 
 # How does Outthentic validate script output ?
 
-There is [Outthentic DSL](https://github.com/melezhik/outthentic) - the language to validate a text against formal rules. Mostly these are rexeg patterns, but Outthentic::DSL provides even more features. If file named `story.check` exists Outthentic read this file and validate script's stdout against rules taken from this file.
+There is [Outthentic DSL](https://github.com/melezhik/outthentic) - the language to validate a text against formal rules. Mostly these are rexeg patterns, but Outthentic::DSL provides even more features. If file named `story.check` exists Outthentic read this file and validate script's stdout against the rules taken from this file.
 
 For example:
 
