@@ -52,11 +52,11 @@ There are 2 simple checks performed:
 
 If at least one of this steps is not true, Outthentic generates overall status as `FAILURE`.
 
-Here is example of a script's failure because of none zero exit code of a script:
+Here is an example of a script's failure because of none zero exit code of a script:
 
 ![script fail](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail.png)
 
-Here is example of a script's failure when script's stout did not pass checks from the check file:
+Here is an another example of a script's failure when script's stout did not pass checks from the check file:
 
 ![script fail2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail2.png)
 
