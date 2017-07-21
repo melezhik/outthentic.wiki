@@ -98,7 +98,6 @@ Yes you can. There are two cases here.
 
 If you run script  by hook, then you use `run_story($name,\%args)` function to pass some arguments to. These arguments are accessible by using `story_var()` inside script being called:
 
-
 ![echo](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/echo.png)
 
 
@@ -106,6 +105,7 @@ If you run script  by hook, then you use `run_story($name,\%args)` function to p
 
 All command line parameters are accessible by `config()` function inside your scripts:
 
+![your name](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/your-name.png)
 
 
  
