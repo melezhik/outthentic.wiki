@@ -177,7 +177,7 @@ Use function `cli_args()` which just transparently pass everything comes after `
 ![external2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/external2.png)
 
 
-There is also "magical" coercion of `args` array in configuration file which result in calling external program with its "native" command line arguments:
+There is also "magical" coercion of `args` array in configuration file which results in calling external program with its "native" command line arguments:
  
 ![external3](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/external3.png)
 
