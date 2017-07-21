@@ -84,9 +84,9 @@ Moreover, Outthentic provides some helpers to make Perl5 libraries usage more ea
 
 ## Multiple scripts support
 
-I have more than one script in my project. Sometimes I call one script from another. Sometimes I run scripts independently. 
+> I have more than one script in my project. Sometimes I call one script from another. Sometimes I run scripts independently. 
 
-But these are all the scripts related to _the same task_ and I want to keep them in _one place_. Is it possible in Outthentic? 
+> But these are all the scripts related to _the same task_ and I want to keep them in _one place_. Is it possible in Outthentic? 
 
 Definitely! Outthentic is script oriented framework and that means it work smoothly with scripts in many ways.
 
@@ -170,7 +170,7 @@ A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - outthen
 
 ## Creating wrappers for external scripts.
 
-I have an external script which I want to use inside my Outthentic scripts, however script's command line arguments are hard to express in Outthentic style ( `--param name=value` ). What should I do?
+> I have an external script which I want to use inside my Outthentic scripts, however script's command line arguments are hard to express in Outthentic style ( `--param name=value` ). What should I do?
 
 You can use so called free style command line arguments to create Outthentic Bash wrappers for external script.
 
