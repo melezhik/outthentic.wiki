@@ -114,3 +114,12 @@ Yes you can. You defined file named `suite.yaml` at the top of the root director
 
 ![config](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/config.png)
  
+
+# Can you other formats when define script configuration files?
+
+Yes, you have choice of three formats:
+
+* YAML
+* JSON
+* [Config::General](https://metacpan.org/pod/Config::General)
+
