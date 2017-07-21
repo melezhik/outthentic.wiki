@@ -90,13 +90,22 @@ Just place your main script at the top of directory and then place helpers scrip
 
 Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question about multiple scripts )
 
-# Can I pass arguments to story.
+# Can I pass arguments to my scripts?
 
 Yes you can. There are two cases here.
 
-1. You run story by hook, then you use `run_story($name,\%args)` function to pass some arguments to story. These arguments are accessible by using `story_var()` inside script being called:
+1. You want to pass arguments to script being called via hook.
+
+If you run script  by hook, then you use `run_story($name,\%args)` function to pass some arguments to. These arguments are accessible by using `story_var()` inside script being called:
 
 
 ![echo](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/echo.png)
+
+
+2. You pass command line arguments to your script.
+
+All command line parameters are accessible by `config()` function inside your scripts:
+
+
 
  
