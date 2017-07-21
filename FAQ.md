@@ -25,7 +25,7 @@ Word "Outthentic" is "made of" two words: `Authentic` means true or genuine and 
 
 Strun is a [S]tory [R]unner - console client to execute outthentic scripts. 
 
-Outthentic scripts never run directly but they parsed by strun, then get complied into internal formal and finally get executed.
+Outthentic scripts never run directly but they get parsed by strun, then get complied into internal format and finally get executed.
 
 # What does term `story` mean ?
 
