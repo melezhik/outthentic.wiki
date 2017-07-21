@@ -11,7 +11,7 @@ Outthentic supports 4 languages: `Perl5, Bash, Ruby and Python`, you can write y
 
 # I have existed Perl script, how can I port it to Outthentic ?
 
-1. rename your script to story.pl: `my script.pl story.pl`
+1. rename your script to story.pl: `cp script.pl story.pl`
 2. run story runner to execute script in Outthentic environment: `strun`
 
 For example:
