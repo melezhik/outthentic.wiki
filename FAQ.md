@@ -164,11 +164,11 @@ Having your script uploaded to SparrowHub, other can easily install, configure a
 
 ## Where can I find examples outthentic scripts ?
 
-A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - outthentic script repository.
+A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - Outthentic script repository.
 
 ## Creating wrappers for external scripts.
 
-> I have an external script which I want to use inside my Outthentic scripts, however script's command line arguments are hard to express in Outthentic style ( `--param name=value` ). What should I do?
+> I have an external script which I want to use inside my Outthentic scripts, however script's command line arguments are hard to express in Outthentic style ( `--param name=value` and  then `config()->{name}` ). What should I do?
 
 You can use so called free style command line arguments to create Outthentic Bash wrappers for external script.
 
@@ -182,3 +182,15 @@ There is also "magical" coercion of `args` array in configuration file which res
 ![external3](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/external3.png)
 
 Read more about this at Outthentic documentation pages, section [Free style command line parameters](https://github.com/melezhik/outthentic#free-style-command-line-parameters).
+
+## Porting Perl scripts which consumes command line parameters in Getopt::Long and friends format.
+
+> I have already have script which gets parameters using standard Perl modules like Getopt::Long
+> so rewriting my script to use Outthentic parameters style ( `--param name=value` and  then `config()->{name}` ) seems quite demanding. What would you suggest?
+
+This is very close to the previous question "Creating wrappers for external scripts". 
+
+You've got two options here:
+
+1. Rewrite your script to make it compatible with Outthentic input parameters format
+2. Create wrapper and use free style command line parameters to call your script inside wrapper.
