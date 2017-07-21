@@ -108,4 +108,9 @@ All command line parameters are accessible by `config()` function inside your sc
 ![your name](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/your-name.png)
 
 
+# Can I create default configuration for my script ? 
+
+Yes you can. You defined file named `suite.yaml` at the top of the root directory where you set configuration parameters in YAML format:
+
+![config](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/config.png)
  
