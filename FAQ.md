@@ -48,7 +48,7 @@ There are 2 simple steps:
 * Script exit code should be `0`
 * If check files exists, all checks in this file should pass when match against script's stdout. 
 
-If one of this steps is not true Outthentic generates overall status as `FAILURE`
+If one of this steps is not true Outthentic generates overall status as `FAILURE`.
 
 Here is example of script failure due to none zero exit code:
 
@@ -58,6 +58,14 @@ Here is example of script failure due to checks do not pass:
 
 ![script fail2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail2.png)
 
+
+# Can I use Perl modules inside outthentic scripts?
+
+Yes, as Outthentic scripts are Perl scripts, you can do everything as you normally do with your Perl script.
+
+Moreover Outthentic provides some helpers to make Perl5 libraries usage more easy. For example you can place your custom Perl modules to the `lib/` directory at the top of Outthentic project and they will accessible inside your script:
+
+ 
 
 
 
