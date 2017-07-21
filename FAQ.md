@@ -45,18 +45,18 @@ Check file is filed named `story.check` where you put some check rules to valida
 
 ## How does Outthentic identify that script succeed ?
 
-There are 2 simple steps taken:
+There are 2 simple checks performed:
 
-* Script's exit code should `0`.
-* If check files exists, all checks in this file should pass when matching against script's stdout. 
+* Script's exit code should be `0`.
+* If check files exists, all checks in this file should pass when matched against script's stdout. 
 
-If one of this steps is not true Outthentic generates overall status as `FAILURE`.
+If at least one of this steps is not true, Outthentic generates overall status as `FAILURE`.
 
-Here is example of a script's failure due to none zero exit code:
+Here is example of a script's failure because of none zero exit code of a script:
 
 ![script fail](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail.png)
 
-Here is example of a script's failure due to checks do not pass:
+Here is example of a script's failure when script's stout did not pass checks from the check file:
 
 ![script fail2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail2.png)
 
