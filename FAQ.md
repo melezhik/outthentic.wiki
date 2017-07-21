@@ -62,7 +62,7 @@ Here is example of a script's failure due to checks do not pass:
 
 # What is Outthentic project ( or suite ) ?
 
-Outthentic project or suite is a set of related scripts (stories), see also the question about "Multiple scripts".
+Outthentic project or suite is a set of related scripts (stories), see also the question "Multiple scripts support".
 
 Technically speaking Outthentic project is just a directory at the top of which you run story runner. 
 
@@ -109,7 +109,7 @@ See also the question "What is Outthentic project ( or suite ) ?"
 
 # What are the hooks?
 
-Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question about multiple scripts )
+Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question "Multiple scripts support" )
 
 # Can I pass arguments to my scripts?
 
@@ -143,4 +143,23 @@ Yes, you have choice of three formats:
 * YAML
 * JSON
 * [Config::General](https://metacpan.org/pod/Config::General)
+
+Just name your configuration file as `suite.yaml`, `suite.json` or `suite.ini` respectively.
+
+
+# How can I share my scripts using Outthentic?
+
+You can distributes your Outthentic scripts by using [Sparrow](https://github.com/melezhik/sparrow) - scripts manager.
+
+It's extremely easy as Outthentic is fully integrated with Sparrow. Just a create sparrow meta file and upload the script into [SparrowHub](http://sparrowhub.org) repository:
+
+![sparrow](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow.png)
+
+# How users can install and run my scripts?
+
+Outthentic scripts are distributed by Sparrow - script manager. See the question "How can I share my scripts using Outthentic?" on how to share outthentic scripts.
+
+Having your script uploaded to SparrowHub, other can easily install, configure and run it:
+
+![sparrow2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow2.png)
 
