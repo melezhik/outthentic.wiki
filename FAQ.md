@@ -29,13 +29,28 @@ Strun is a [S]tory [R]unner - console client to execute outthentic scripts.
 
 In short, story is elementary unit in Outthentic system. _Usually_ story is an abstraction for the script to run and its check rules to validate script's stdout.
 
-# How Outthentic validate script output?
+# How does Outthentic validate script output?
 
 There is [Outthentic DSL](https://github.com/melezhik/outthentic) - a language to validate a text against formal rules. Mostly these are rexeg patterns. If file named `story.check` exists Outthentic read this file and validate script's stdout.
 
 For example:
 
 ![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/story-check.png)
+
+# What is check file ?
+
+Check file is filed named `story.check` where you put some check rules to validate script's stdout.
+
+# How does Outthentic identify that script succeed?
+
+There are 2 simple steps:
+
+* Script exit code should be `0`
+* If check files exists, all checks in this file should pass when match against script's stdout. 
+
+Here is example of script failure due to none zero exit code:
+
+![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail.png)
 
 
 
