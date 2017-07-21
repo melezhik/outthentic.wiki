@@ -65,6 +65,8 @@ Yes, as Outthentic scripts are Perl scripts, you can do everything as you normal
 
 Moreover Outthentic provides some helpers to make Perl5 libraries usage more easy. For example you can place your custom Perl modules to the `lib/` directory at the top of Outthentic project and they will accessible inside your script:
 
+![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
+
  
 
 
