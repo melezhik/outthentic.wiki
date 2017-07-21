@@ -111,7 +111,7 @@ See also the question "What is Outthentic project ( or suite ) ?"
 
 Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question "Multiple scripts support" )
 
-# Can I pass arguments to my scripts?
+# Can I pass ( command line ) arguments to my scripts?
 
 Yes you can. There are two cases here.
 
@@ -124,7 +124,9 @@ If you run script  by hook, then you use `run_story($name,\%args)` function to p
 
 2. You pass command line arguments to your script.
 
-All command line parameters are accessible by `config()` function inside your scripts:
+Use `strun --param $name=$value --param $name=$value` notation to pass parameters to your scripts via command line.
+
+All the parameters are accessible by `config()` function inside cripts:
 
 ![your name](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/your-name.png)
 
@@ -166,12 +168,19 @@ Having your script uploaded to SparrowHub, other can easily install, configure a
 
 A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - outthentic script repository.
 
-# I have external script and I can't export to Outthentic, however I want to use it inside my Outthentic scripts, what should I do?
+# I have external script which I want to use inside my Outthentic scripts, however script's command line arguments 
+are hard to express in Outthentic command line parameters  style ( `--param name=value` ). What should I do?
 
-There are 2 cases here.
+You can use so called free style command line arguments to create Outthentic Bash wrappers for external script.
 
-1. You ran external script inside story:
+Use function `cli_args()` which just transparently pass everything comes after `--` in strun invocation:
 
-![sparrow2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow2.png)
+![external2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/extrenal2.png)
 
+
+There is also "magical" coercion of `args` array in configuration file which result in calling external program with its "native" command line arguments:
+ 
+![external3](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/extrenal3.png)
+
+Read more about this at Outthentic documentation pages, section [Free style command line parameters](https://github.com/melezhik/outthentic#free-style-command-line-parameters).
 
