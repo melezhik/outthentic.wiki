@@ -67,13 +67,13 @@ Moreover Outthentic provides some helpers to make Perl5 libraries usage more eas
 
 ![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
 
-# I have more than one script in my porject. Sometimes I call one script from another, sometimes run scripts independently. But these are all script related to one task and I want to keep them in one place. is it possisle  in Outthentic? 
+# I have more than one script in my porject. Sometimes I call one script from another, sometimes I run scripts independently. But these are all the scripts related to the same task and I want to keep them in one place. Is it possible in Outthentic? 
 
-Definitely! Outthentic is script oriented framework and that means it work smoothly when with scripts - one or many.
+Definitely! Outthentic is script oriented framework and that means it work smoothly with scripts in many ways.
 
 There are two scenarios here.
 
-1. You have set of related script, that you run independently, for example a suite of scripts related to a one task.
+1. You have a set of related script, that you run independently, for example a suite of scripts related to a one task.
 
 Just place every script into different sub directory under the top of root directory  and run them independently by using `--story` option:
 
