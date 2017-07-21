@@ -2,7 +2,7 @@ Outthentic FAQ Pages.
 
 # What is Outthentic ?
 
-Outthentic is a script development framework. You can write new scripts from the scratch or port existed script to Outthentic.
+Outthentic is a script development framework. You can write new scripts from the scratch or port existed scripts to Outthentic.
 
 # On which languages I can write scripts in Outthentic ?
 
