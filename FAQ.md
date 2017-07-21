@@ -168,8 +168,7 @@ Having your script uploaded to SparrowHub, other can easily install, configure a
 
 A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - outthentic script repository.
 
-# I have external script which I want to use inside my Outthentic scripts, however script's command line arguments 
-are hard to express in Outthentic command line parameters  style ( `--param name=value` ). What should I do?
+# I have external script which I want to use inside my Outthentic scripts, however script's command line arguments are hard to express in Outthentic command line parameters  style ( `--param name=value` ). What should I do?
 
 You can use so called free style command line arguments to create Outthentic Bash wrappers for external script.
 
