@@ -71,7 +71,7 @@ This is directory is could be also referred as the project root directory.
 A typical layout of the Outthentic project is script named `story.pl` on the top of directory and
 possible other stories and modules inside:
 
-![project](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/project.png)
+![project2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/project2.png)
 
 
 # Can I use Perl modules inside outthentic scripts ?
