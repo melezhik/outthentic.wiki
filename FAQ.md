@@ -35,7 +35,7 @@ There is [Outthentic DSL](https://github.com/melezhik/outthentic) - a language t
 
 For example:
 
-![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/story-check.png)
+![check](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/story-check.png)
 
 # What is check file ?
 
