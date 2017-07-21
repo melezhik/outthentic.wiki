@@ -17,21 +17,21 @@ For example:
 
 ![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/port-perl-script.png)
 
-# Why is the framework named Outthentic?
+# Why is the framework named Outthentic ?
 
 Word "Outthentic" is "made of" two words: `Authentic` means true or genuine and `Out` - relates to the script stdout. Outthentic paradigm is to run scripts and validate its work by checking script's stdout by some check rules.
 
-# What is console tool named `strun`?
+# What is console tool named `strun` ?
 
 Strun is a [S]tory [R]unner - console client to execute outthentic scripts. 
 
 Outthentic scripts never run directly but they parsed by strun, then get complied into internal formal and finally get executed.
 
-# What does term `story` mean?
+# What does term `story` mean ?
 
 In short, story is elementary unit in Outthentic system. _Usually_ story is an abstraction for the script to run and some check rules to validate the script's stdout.
 
-# How does Outthentic validate script output?
+# How does Outthentic validate script output ?
 
 There is [Outthentic DSL](https://github.com/melezhik/outthentic) - the language to validate a text against formal rules. Mostly these are rexeg patterns, but Outthentic::DSL provides even more features. If file named `story.check` exists Outthentic read this file and validate script's stdout against rules taken from this file.
 
@@ -43,7 +43,7 @@ For example:
 
 Check file is filed named `story.check` where you put some check rules to validate script's stdout. Check files are optional, script might not have a check file. 
 
-# How does Outthentic identify that script succeed?
+# How does Outthentic identify that script succeed ?
 
 There are 2 simple steps taken:
 
@@ -74,7 +74,7 @@ possible other stories and modules inside:
 ![project](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/project.png)
 
 
-# Can I use Perl modules inside outthentic scripts?
+# Can I use Perl modules inside outthentic scripts ?
 
 Yes, as Outthentic scripts are Perl scripts, you can do everything as you normally do with Perl scripts.
 
@@ -111,7 +111,7 @@ See also the question "What is Outthentic project ( or suite ) ?"
 
 Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question "Multiple scripts support" )
 
-# Can I pass ( command line ) arguments to my scripts?
+# Can I pass ( command line ) arguments to my scripts ?
 
 Yes you can. There are two cases here.
 
@@ -148,7 +148,7 @@ Yes, you have choice of three formats:
 Just name your configuration file as `suite.yaml`, `suite.json` or `suite.ini` respectively.
 
 
-# How can I share my scripts using Outthentic?
+# How can I share my scripts using Outthentic ?
 
 You can distributes your Outthentic scripts by using [Sparrow](https://github.com/melezhik/sparrow) - scripts manager.
 
@@ -156,7 +156,7 @@ It's extremely easy as Outthentic is fully integrated with Sparrow. Just a creat
 
 ![sparrow](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow.png)
 
-# How users can install and run my scripts?
+# How users can install and run my scripts ?
 
 Outthentic scripts are distributed by Sparrow - script manager. See the question "How can I share my scripts using Outthentic?" on how to share outthentic scripts.
 
@@ -164,7 +164,7 @@ Having your script uploaded to SparrowHub, other can easily install, configure a
 
 ![sparrow2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow2.png)
 
-# Where can I find examples outthentic scripts?
+# Where can I find examples outthentic scripts ?
 
 A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - outthentic script repository.
 
