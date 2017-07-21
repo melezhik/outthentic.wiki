@@ -4,7 +4,7 @@ Outthentic FAQ Pages.
 
 Outthentic is a script development framework. You can write new scripts from the scratch or port existed scripts to Outthentic.
 
-# On which languages I can write scripts in Outthentic ?
+# On which languages can I write scripts in Outthentic ?
 
 Outthentic supports 4 languages: `Perl5, Bash, Ruby and Python`, you can write your scripts on one of the languages listed.
 
