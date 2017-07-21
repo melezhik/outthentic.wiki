@@ -174,7 +174,7 @@ You can use so called free style command line arguments to create Outthentic Bas
 
 Use function `cli_args()` which just transparently pass everything comes after `--` in strun invocation:
 
-![external2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/extrenal2.png)
+![external2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/external2.png)
 
 
 There is also "magical" coercion of `args` array in configuration file which result in calling external program with its "native" command line arguments:
