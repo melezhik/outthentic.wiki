@@ -67,7 +67,17 @@ Moreover Outthentic provides some helpers to make Perl5 libraries usage more eas
 
 ![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
 
- 
+# I have more than one script. Sometimes I call one script from other, sometimes run scripts independently. How can port my scripts into Outthentic in that case? 
+
+Definitely you can! Outthentic is script oriented framework and that means it work smoothly when with scripts.
+
+There are two scenarios here.
+
+1. Having a set of related script, that you run independently, for example a suite of scripts related to a one task.
+
+Just place every script into different sub directory under the top directory  and run them independently by using `--story` option:
+
+![multi scripts](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts.png)
 
 
 
