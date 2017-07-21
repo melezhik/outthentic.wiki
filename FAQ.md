@@ -17,74 +17,95 @@ For example:
 
 ![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/port-perl-script.png)
 
-# Why you call the framework Outthentic?
+# Why is the framework named Outthentic?
 
-Word "Outthentic" is "made of" two words: `Authentic` means true or genuine and `Out` - relates to program stdout. Outthentic paradigm is to run scripts and validate its work by checking script's stdout by some check rules.
+Word "Outthentic" is "made of" two words: `Authentic` means true or genuine and `Out` - relates to the script stdout. Outthentic paradigm is to run scripts and validate its work by checking script's stdout by some check rules.
 
 # What is console tool named `strun`?
 
 Strun is a [S]tory [R]unner - console client to execute outthentic scripts. 
 
+Outthentic scripts never run directly but they parsed by strun, then get complied into internal formal and finally get executed.
+
 # What does term `story` mean?
 
-In short, story is elementary unit in Outthentic system. _Usually_ story is an abstraction for the script to run and its check rules to validate script's stdout.
+In short, story is elementary unit in Outthentic system. _Usually_ story is an abstraction for the script to run and some check rules to validate the script's stdout.
 
 # How does Outthentic validate script output?
 
-There is [Outthentic DSL](https://github.com/melezhik/outthentic) - a language to validate a text against formal rules. Mostly these are rexeg patterns. If file named `story.check` exists Outthentic read this file and validate script's stdout.
+There is [Outthentic DSL](https://github.com/melezhik/outthentic) - the language to validate a text against formal rules. Mostly these are rexeg patterns, but Outthentic::DSL provides even more features. If file named `story.check` exists Outthentic read this file and validate script's stdout against rules taken from this file.
 
 For example:
 
 ![check](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/story-check.png)
 
-# What is check file ?
+# What is the check file ?
 
-Check file is filed named `story.check` where you put some check rules to validate script's stdout.
+Check file is filed named `story.check` where you put some check rules to validate script's stdout. Check files are optional, script might not have a check file. 
 
 # How does Outthentic identify that script succeed?
 
-There are 2 simple steps:
+There are 2 simple steps taken:
 
-* Script exit code should be `0`
-* If check files exists, all checks in this file should pass when match against script's stdout. 
+* Script's exit code should `0`.
+* If check files exists, all checks in this file should pass when matching against script's stdout. 
 
 If one of this steps is not true Outthentic generates overall status as `FAILURE`.
 
-Here is example of script failure due to none zero exit code:
+Here is example of a script's failure due to none zero exit code:
 
 ![script fail](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail.png)
 
-Here is example of script failure due to checks do not pass:
+Here is example of a script's failure due to checks do not pass:
 
 ![script fail2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail2.png)
+
+# What is Outthentic project ( or suite ) ?
+
+Outthentic project or suite is a set of related scripts (stories), see also the question about "Multiple scripts".
+
+Technically speaking Outthentic project is just a directory at the top of which you run story runner. 
+
+This is directory is could be also referred as the project root directory.
+
+A typical layout of the Outthentic project is script named `story.pl` on the top of directory and
+possible other stories and modules inside:
+
+![project](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/project.png)
 
 
 # Can I use Perl modules inside outthentic scripts?
 
-Yes, as Outthentic scripts are Perl scripts, you can do everything as you normally do with your Perl script.
+Yes, as Outthentic scripts are Perl scripts, you can do everything as you normally do with Perl scripts.
 
-Moreover Outthentic provides some helpers to make Perl5 libraries usage more easy. For example you can place your custom Perl modules to the `lib/` directory at the top of Outthentic project and they will accessible inside your script:
+Moreover, Outthentic provides some helpers to make Perl5 libraries usage more easy. For example, you can place your custom Perl modules to the `lib/` directory at the top project root directory and they will accessible inside your script ( as `$porject_root_dir/lib/` is included into @INC ):
 
 ![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
 
-# I have more than one script in my project. Sometimes I call one script from another, sometimes I run scripts independently. But these are all the scripts related to the same task and I want to keep them in one place. Is it possible in Outthentic? 
+# Multiple scripts support
+
+I have more than one script in my project. Sometimes I call one script from another. Sometimes I run scripts independently. 
+
+But these are all the scripts related to _the same task_ and I want to keep them in _one place_. Is it possible in Outthentic? 
 
 Definitely! Outthentic is script oriented framework and that means it work smoothly with scripts in many ways.
 
 There are two scenarios here.
 
-1. You have a set of related script, that you run independently, for example a suite of scripts related to a one task.
+1. You have a set of related script, that you run independently, for example a suite of scripts related to the same task.
 
-Just place every script into different sub directory under the top of root directory  and run them independently by using `--story` option:
+Just place every script into different sub directory under the top of project root directory and run them independently by using `--story` option:
 
 ![multi scripts](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts.png)
 
 
 2. You have one main script and many helper scripts ( libraries ) which you call from this one.
 
-Just place your main script at the top of directory and then place helpers scripts under `modules/` directory. Then you can call helpers script _before_ the main script using hooks:
+Just place your main script at the top of project root directory and then place helpers scripts under `modules/` directory. Then you can call helpers script _before_ the main script using hooks:
 
 ![multi scripts2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts2.png)
+
+See also the question "What is Outthentic project ( or suite ) ?"
 
 # What are the hooks?
 
