@@ -67,7 +67,7 @@ Moreover Outthentic provides some helpers to make Perl5 libraries usage more eas
 
 ![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
 
-# I have more than one script in my porject. Sometimes I call one script from another, sometimes I run scripts independently. But these are all the scripts related to the same task and I want to keep them in one place. Is it possible in Outthentic? 
+# I have more than one script in my project. Sometimes I call one script from another, sometimes I run scripts independently. But these are all the scripts related to the same task and I want to keep them in one place. Is it possible in Outthentic? 
 
 Definitely! Outthentic is script oriented framework and that means it work smoothly with scripts in many ways.
 
@@ -84,8 +84,19 @@ Just place every script into different sub directory under the top of root direc
 
 Just place your main script at the top of directory and then place helpers scripts under `modules/` directory. Then you can call helpers script _before_ the main script using hooks:
 
-![multi scripts](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts2.png)
+![multi scripts2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts2.png)
+
+# What are the hooks?
+
+Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question about multiple scripts )
+
+# Can I pass arguments to story.
+
+Yes you can. There are two cases here.
+
+1. You run story by hook, then you use `run_story($name,\%args)` function to pass some arguments to story. These arguments are accessible by using `story_var()` inside script being called:
 
 
+![echo](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/echo.png)
 
  
