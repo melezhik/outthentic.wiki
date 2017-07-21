@@ -8,7 +8,6 @@ Outthentic is a script development framework. You can write new scripts from the
 
 Outthentic supports 4 languages: `Perl5, Bash, Ruby and Python`, you can write your scripts on one of the languages listed.
 
-
 # I have existed Perl script, how can I port it to Outthentic ?
 
 1. rename your script to story.pl: `cp script.pl story.pl`
@@ -17,6 +16,19 @@ Outthentic supports 4 languages: `Perl5, Bash, Ruby and Python`, you can write y
 For example:
 
 ![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/port-perl-script.png)
+
+# Why you call the framework Outthentic?
+
+Word "Outthentic" is "made of" two words: `Authentic` means true or genuine and `Out` - relates to program stdout. Outthentic paradigm is to run scripts and validate its work by checking script's stdout by some check rules.
+
+# What is console tool named `strun`?
+
+Strun is a [S]tory [R]unner - console client to execute outthentic scripts. 
+
+# What does term `story` mean?
+
+In short, story is elementary unit in Outthentic system. _Usually_ story is abstraction for script to run and its check rules to validate script's stdout.
+
 
 
 
