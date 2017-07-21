@@ -52,11 +52,11 @@ If one of this steps is not true Outthentic generates overall status as `FAILURE
 
 Here is example of script failure due to none zero exit code:
 
-![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail.png)
+![script fail](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail.png)
 
 Here is example of script failure due to checks do not pass:
 
-![port-perl-script](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail2.png)
+![script fail2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/script-fail2.png)
 
 
 
