@@ -14,6 +14,11 @@ Outthentic supports 4 languages: `Perl5, Bash, Ruby and Python`, you can write y
 1. rename your script to story.pl: `my script.pl story.pl`
 2. run story runner to execute script in Outthentic environment: `strun`
 
+For example:
+
+
+
+
 
 
  
