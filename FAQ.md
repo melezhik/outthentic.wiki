@@ -68,8 +68,8 @@ Technically speaking Outthentic project is just a directory at the top of which 
 
 This is directory is could be also referred as the project root directory.
 
-A typical layout of the Outthentic project is script named `story.pl` on the top of directory and
-possible other stories and modules inside:
+A typical layout of the Outthentic project is script named `story.pl` on the top of project root directory and
+possible other stories and modules inside. Every script _might_ be accompanied with check file ( `story.check` ).
 
 ![project2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/project2.png)
 
