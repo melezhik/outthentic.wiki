@@ -67,18 +67,24 @@ Moreover Outthentic provides some helpers to make Perl5 libraries usage more eas
 
 ![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
 
-# I have more than one script. Sometimes I call one script from other, sometimes run scripts independently. How can port my scripts into Outthentic in that case? 
+# I have more than one script in my porject. Sometimes I call one script from another, sometimes run scripts independently. But these are all script related to one task and I want to keep them in one place. is it possisle  in Outthentic? 
 
-Definitely you can! Outthentic is script oriented framework and that means it work smoothly when with scripts.
+Definitely! Outthentic is script oriented framework and that means it work smoothly when with scripts - one or many.
 
 There are two scenarios here.
 
-1. Having a set of related script, that you run independently, for example a suite of scripts related to a one task.
+1. You have set of related script, that you run independently, for example a suite of scripts related to a one task.
 
-Just place every script into different sub directory under the top directory  and run them independently by using `--story` option:
+Just place every script into different sub directory under the top of root directory  and run them independently by using `--story` option:
 
 ![multi scripts](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts.png)
 
+
+2. You have one main script and many helper scripts ( libraries ) which you call from this one.
+
+Just place your main script at the top of directory and then place helpers scripts under `modules/` directory. Then you can call helpers script _before_ the main script using hooks:
+
+![multi scripts](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/multi-scripts2.png)
 
 
 
