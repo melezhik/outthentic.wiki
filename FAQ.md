@@ -84,9 +84,7 @@ Moreover, Outthentic provides some helpers to make Perl5 libraries usage more ea
 
 ## Multiple scripts support
 
-> I have more than one script in my project. Sometimes I call one script from another. Sometimes I run scripts independently. 
-
-> But these are all the scripts related to _the same task_ and I want to keep them in _one place_. Is it possible in Outthentic? 
+> I have more than one script in my project. Sometimes I call one script from another. Sometimes I run scripts independently. But these are all the scripts related to _the same task_ and I want to keep them in _one place_. Is it possible in Outthentic? 
 
 Definitely! Outthentic is script oriented framework and that means it work smoothly with scripts in many ways.
 
