@@ -128,7 +128,6 @@ All command line parameters are accessible by `config()` function inside your sc
 
 ![your name](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/your-name.png)
 
-
 # Can I create default configuration for my script ? 
 
 Yes you can. You defined file named `suite.yaml` at the top of the root directory where you set configuration parameters in YAML format:
@@ -162,4 +161,17 @@ Outthentic scripts are distributed by Sparrow - script manager. See the question
 Having your script uploaded to SparrowHub, other can easily install, configure and run it:
 
 ![sparrow2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow2.png)
+
+# Where can I find examples outthentic scripts?
+
+A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - outthentic script repository.
+
+# I have external script and I can't export to Outthentic, however I want to use it inside my Outthentic scripts, what should I do?
+
+There are 2 cases here.
+
+1. You ran external script inside story:
+
+![sparrow2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow2.png)
+
 
