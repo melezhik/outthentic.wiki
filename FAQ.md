@@ -194,3 +194,7 @@ You've got two options here:
 
 1. Rewrite your script to make it compatible with Outthentic input parameters format
 2. Create wrapper and use free style command line parameters to call your script inside wrapper.
+
+## How can I declare CPAN dependencies in my scripts by using Outthentic ?
+
+You can create a cpanfile in the project root directory to declare CPAN dependencies for your script and then upload the script to SparrowHub, see the question "How can I share my scripts using Outthentic ?". After that when your script gets installed by Sparrow, CPAN dependencies will be installed as well and so will be accessible in your script.
