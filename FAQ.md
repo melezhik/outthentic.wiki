@@ -4,11 +4,11 @@
 
 Outthentic is a script development framework. You can write new scripts from the scratch or port existed scripts to Outthentic.
 
-## On which languages can I write scripts in Outthentic ?
+## In which languages can I write scripts for Outthentic ?
 
 Outthentic supports 4 languages: `Perl5, Bash, Ruby and Python`, you can write your scripts on one of the languages listed.
 
-## I have existed Perl script, how can I port it to Outthentic ?
+## I have an existing Perl script, how can I port it to Outthentic ?
 
 1. rename your script to story.pl: `cp script.pl story.pl`
 2. run story runner to execute script in Outthentic environment: `strun`
@@ -23,7 +23,7 @@ Word "Outthentic" is "made of" two words: `Authentic` means true or genuine and 
 
 ## What is console tool named `strun` ?
 
-Strun is a [S]tory [R]unner - console client to execute outthentic scripts. 
+Strun is a [St]ory [R]unner - console client to execute outthentic scripts. 
 
 Outthentic scripts never run directly but they get parsed by strun, then get complied into internal format and finally get executed.
 
@@ -33,7 +33,7 @@ In short, story is elementary unit in Outthentic system. _Usually_ story is an a
 
 ## How does Outthentic validate script's output ?
 
-There is [Outthentic DSL](https://github.com/melezhik/outthentic) - the language to validate a text against formal rules. Mostly these are rexeg patterns, but Outthentic::DSL provides even more features. If file named `story.check` exists Outthentic read this file and validate script's stdout against the rules taken from this file.
+There is [Outthentic DSL](https://github.com/melezhik/outthentic) - the language to validate a text against formal rules. Mostly these are rexeg patterns, but Outthentic::DSL provides even more features. If file named `story.check` exists Outthentic reads this file and validates the script's stdout against the rules taken from this file.
 
 For example:
 
@@ -43,7 +43,7 @@ For example:
 
 Check file is filed named `story.check` where you put some check rules to validate script's stdout. Check files are optional, script might not have a check file. 
 
-## How does Outthentic identify that script succeed ?
+## How does Outthentic identify that a script succeeds ?
 
 There are 2 simple checks performed:
 
@@ -78,7 +78,7 @@ possible other stories and modules inside. Every script _might_ be accompanied w
 
 Yes, as Outthentic scripts are Perl scripts, you can do everything as you normally do with Perl scripts.
 
-Moreover, Outthentic provides some helpers to make Perl5 libraries usage more easy. For example, you can place your custom Perl modules to the `lib/` directory at the top project root directory and they will accessible inside your script ( as `$porject_root_dir/lib/` is included into @INC ):
+Moreover, Outthentic provides some helpers to make Perl5 libraries usage easier. For example, you can place your custom Perl modules to the `lib/` directory at the top project root directory and they will accessible inside your script ( as `$project_root_dir/lib/` is included into @INC ):
 
 ![Perl modules usage](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/perl-modules-usage.png)
 
@@ -107,7 +107,7 @@ See also the question "What is Outthentic project ( or suite ) ?"
 
 ## What are the hooks?
 
-Hooks are scripts that get run _before_ story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question "Multiple scripts support" )
+Hooks are scripts that get run _before_ your story script. Every story might have a hook. There are many things you can do with hooks, however usually you want use hooks to _run one story before another_ ( see also the question "Multiple scripts support" )
 
 ## Can I pass ( command line ) arguments to my scripts ?
 
@@ -130,7 +130,7 @@ All the parameters are accessible by `config()` function inside cripts:
 
 ## Can I create default configuration for my script ? 
 
-Yes you can. You defined file named `suite.yaml` at the top of the root directory where you set configuration parameters in YAML format:
+Yes you can. Create a file named `suite.yaml` at the top of the root directory where you set configuration parameters in YAML format:
 
 ![config](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/config.png)
  
@@ -162,7 +162,7 @@ Having your script uploaded to SparrowHub, other can easily install, configure a
 
 ![sparrow2](https://raw.githubusercontent.com/melezhik/outthentic/master/faq/images/sparrow2.png)
 
-## Where can I find examples outthentic scripts ?
+## Where can I find examples Outthentic scripts ?
 
 A lot of scripts could be found at [SparrowHub](http://sparrowhub.org) - Outthentic script repository.
 
